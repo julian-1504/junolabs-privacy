@@ -17,14 +17,24 @@ Unter dieser Adresse erreichst du den Anbieter mit allen Fragen zum Datenschutz.
 
 ## Die kurze Fassung
 
-Dictomat schickt deine Aufnahmen und Texte direkt an die Dienste, die **du selbst** in der App
-einträgst, und nur dorthin. Es gibt keinen Server des Anbieters, kein Nutzerkonto, keine
+Ohne eigenen Dienst werden deine Aufnahmen auf deinem Gerät erkannt, und Dictomat überträgt
+nichts. Trägst **du selbst** in der App Dienste ein, schickt Dictomat deine Aufnahmen und Texte
+direkt an diese Dienste, und nur dorthin. Es gibt keinen Server des Anbieters, kein Nutzerkonto, keine
 Werbung und keine Auswertung deiner Nutzung. Der Anbieter erhält weder deine Aufnahmen noch
 deine Texte noch deine API-Schlüssel.
 
+## Erkennung auf dem Gerät
+
+Solange du keinen Dienst für die Transkription eingetragen hast, übergibt Dictomat die Aufnahme an
+die Spracherkennung, die Android für die Erkennung auf dem Gerät bereitstellt. Das Gleiche
+geschieht, wenn dein Dienst nicht erreichbar ist. Diese Erkennung ist Teil deines Android-Systems
+und kommt je nach Gerät von Google oder vom Hersteller. Dictomat verwendet ausschließlich die
+Variante, die auf dem Gerät arbeitet. Fehlt ein Sprachpaket, lädt Android es, wenn du in Dictomat
+auf „Laden“ tippst.
+
 ## Was an deine Dienste geht
 
-Dictomat braucht einen Dienst, der Sprache in Text umwandelt. Ein zweiter Dienst kann den Text
+Eigene Dienste sind freiwillig. Ein Dienst kann Sprache in Text umwandeln, ein zweiter den Text
 bereinigen und Befehle ausführen. Adresse, Modell und API-Schlüssel trägst du selbst ein. Die
 App überträgt verschlüsselt (HTTPS):
 
@@ -77,8 +87,9 @@ Im privaten Speicherbereich der App, den andere Apps nicht lesen können, liegen
 
 - **Verlauf:** erkannter und eingefügter Text, Zeitpunkt, Dauer und die App, in die du diktiert
   hast. Die Texte von Sprachbefehlen gehören dazu.
-- **Fehlgeschlagene Aufnahmen:** Konnte ein Diktat nicht erkannt werden, bleibt die Aufnahme im
-  Verlauf, damit du es erneut versuchen kannst. Nach dem Erkennen wird sie gelöscht.
+- **Aufnahmen für einen neuen Versuch:** Konnte ein Diktat nicht oder wegen eines nicht
+  erreichbaren Dienstes nur auf dem Gerät erkannt werden, bleibt die Aufnahme im Verlauf. Nach
+  einem erfolgreichen neuen Versuch wird sie gelöscht.
 - **Statistik:** nur Zahlen je Diktat, etwa Wörter und Dauer, nie Text.
 - **Wortschatz:** Wörter, Ersetzungen, Textbausteine, Stile, Sprachbefehle und gesperrte Apps
 - **Einstellungen** einschließlich der Adressen deiner Dienste und deiner Tippgeschwindigkeit
@@ -91,7 +102,7 @@ Dictomat ist von der Datensicherung und der Geräteübertragung von Android ausg
 
 ## Wie lange die Daten bleiben
 
-- **Verlauf und fehlgeschlagene Aufnahmen:** ohne deine Änderung 14 Tage. Du kannst die Dauer
+- **Verlauf und Aufnahmen darin:** ohne deine Änderung 14 Tage. Du kannst die Dauer
   ändern, den Verlauf abschalten, einzelne Einträge oder alles löschen.
 - **Statistik:** bis du sie in der App löschst.
 - **Alles andere:** bis du es in der App änderst oder entfernst.

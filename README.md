@@ -115,6 +115,7 @@ For Dictomat (`D:\dev\dictomat-mobile`; the app is in German and English, so bot
 | Statement on the page | Depends on |
 |---|---|
 | What goes to which service | `core/.../Prompts.kt`, `Journal.kt`; `app/.../net/OpenAiClient.kt` |
+| Without a service, recognition only on the device; the device also helps when the service cannot be reached | `app/.../speech/OnDeviceSpeech.kt`: `createOnDeviceSpeechRecognizer`; `DictomatApp.kt`: `speech`; `core/.../DictationController.kt`: `onDevice` |
 | HTTPS only, no redirects | `OpenAiClient.kt`: `urlProblem`, `followRedirects(false)` |
 | The content of snippets stays on the device | `core/.../Pipeline.kt`: `protectSnippets` |
 | What accessibility reads, and no password, PIN or phone fields | `service/DictomatService.kt`: `context`, `updateForeground`; `service/Fields.kt` |

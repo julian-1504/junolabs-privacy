@@ -17,15 +17,24 @@ Write to this address with any question about privacy.
 
 ## In short
 
-Dictomat sends your recordings and texts directly to the services that **you** enter in the app,
-and nowhere else. There is no server of the publisher, no account, no advertising and no
+Without a service of your own, your recordings are recognised on your device, and Dictomat
+transmits nothing. If **you** enter services in the app, Dictomat sends your recordings and texts
+directly to these services, and nowhere else. There is no server of the publisher, no account, no advertising and no
 tracking of how you use the app. The publisher receives neither your recordings nor your texts
 nor your API keys.
 
+## Recognition on the device
+
+As long as you have not entered a transcription service, Dictomat hands the recording to the
+speech recognition that Android provides for use on the device. The same happens when your service
+cannot be reached. This recognition is part of your Android system and comes from Google or the
+manufacturer, depending on the device. Dictomat uses only the variant that works on the device. If
+a language pack is missing, Android loads it when you tap "Load" in Dictomat.
+
 ## What goes to your services
 
-Dictomat needs a service that turns speech into text. A second service can clean up the text and
-carry out commands. You enter the address, model and API key yourself. The app sends, encrypted
+Services of your own are optional. One service can turn speech into text, a second one can clean
+up the text and carry out commands. You enter the address, model and API key yourself. The app sends, encrypted
 (HTTPS):
 
 - **To the transcription service:** the audio recording, the language you chose and, as a
@@ -73,8 +82,9 @@ In the app's private storage, which other apps cannot read:
 
 - **History:** recognised and inserted text, time, duration and the app you dictated into. The
   texts of voice commands are part of it.
-- **Failed recordings:** if a dictation could not be recognised, its recording stays in the
-  history so that you can try again. It is deleted once it has been recognised.
+- **Recordings for another try:** if a dictation could not be recognised, or only on the device
+  because your service could not be reached, its recording stays in the history. It is deleted
+  after another try has succeeded.
 - **Statistics:** only numbers per dictation, such as words and duration, never text.
 - **Vocabulary:** words, replacements, snippets, styles, voice commands and blocked apps
 - **Settings**, including the addresses of your services and your typing speed
@@ -87,7 +97,7 @@ Dictomat is excluded from Android's backup and device transfer.
 
 ## How long data is kept
 
-- **History and failed recordings:** 14 days unless you change it. You can change the period,
+- **History and the recordings in it:** 14 days unless you change it. You can change the period,
   turn the history off, and delete single entries or everything.
 - **Statistics:** until you delete them in the app.
 - **Everything else:** until you change or remove it in the app.
