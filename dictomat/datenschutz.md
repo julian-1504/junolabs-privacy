@@ -100,6 +100,12 @@ installierten Apps. Diese Liste wird nicht übertragen.
 
 Dictomat ist von der Datensicherung und der Geräteübertragung von Android ausgenommen.
 
+Ab Version 0.3.0 kannst du selbst eine Sicherung in eine Datei schreiben. Sie enthält Einstellungen mit den
+Adressen deiner Dienste und den Wortschatz, und nur wenn du das auswählst auch die Texte des
+Verlaufs und die Statistik. API-Schlüssel und Aufnahmen sind nie enthalten. Die Datei ist nicht
+verschlüsselt. Du bestimmst, wo sie gespeichert wird; wählst du einen Cloud-Speicher, liegt sie
+bei dessen Anbieter. Löschen musst du sie dort selbst, auch nach dem Deinstallieren der App.
+
 ## Wie lange die Daten bleiben
 
 - **Verlauf und Aufnahmen darin:** ohne deine Änderung 14 Tage. Du kannst die Dauer

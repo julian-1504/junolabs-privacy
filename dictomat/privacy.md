@@ -95,6 +95,12 @@ installed apps. This list is not transmitted.
 
 Dictomat is excluded from Android's backup and device transfer.
 
+From version 0.3.0 you can write a backup to a file yourself. It contains the settings with the addresses of your
+services and the vocabulary, and only if you choose so the texts of the history and the statistics.
+API keys and recordings are never included. The file is not encrypted. You decide where it is
+stored; if you choose a cloud storage, it is held by that provider. You have to delete it there
+yourself, also after uninstalling the app.
+
 ## How long data is kept
 
 - **History and the recordings in it:** 14 days unless you change it. You can change the period,

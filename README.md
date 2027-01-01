@@ -118,6 +118,7 @@ For Dictomat (`D:\dev\dictomat-mobile`; the app is in German and English, so bot
 | Without a service, recognition only on the device; the device also helps when the service cannot be reached | `app/.../speech/OnDeviceSpeech.kt`: `createOnDeviceSpeechRecognizer`; `DictomatApp.kt`: `speech`; `core/.../DictationController.kt`: `onDevice` |
 | HTTPS only, no redirects | `OpenAiClient.kt`: `urlProblem`, `followRedirects(false)` |
 | The content of snippets stays on the device | `core/.../Pipeline.kt`: `protectSnippets` |
+| A backup file only by the user, never with keys or recordings, history only if chosen | `data/Backup.kt`; `ui/BackupScreen.kt`; `DictomatApp.kt`: `backup`, `restore` |
 | What accessibility reads, and no password, PIN or phone fields | `service/DictomatService.kt`: `context`, `updateForeground`; `service/Fields.kt` |
 | History kept for 14 days by default | `data/Settings.kt`: `historyDays`; `data/History.kt` |
 | API keys encrypted with the Android Keystore | `data/KeyStore.kt` |
