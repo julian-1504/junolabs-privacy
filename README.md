@@ -25,6 +25,10 @@ summitrush/
   index.md               → /junolabs-privacy/summitrush/
   datenschutz.md         → /junolabs-privacy/summitrush/datenschutz.html
   privacy.md             → /junolabs-privacy/summitrush/privacy.html
+dictomat/
+  index.md               → /junolabs-privacy/dictomat/
+  datenschutz.md         → /junolabs-privacy/dictomat/datenschutz.html
+  privacy.md             → /junolabs-privacy/dictomat/privacy.html
 ```
 
 **Kein Jekyll-Theme.** Das Layout gehört uns. Ein fremdes Theme setzt englischen Text um
@@ -104,3 +108,17 @@ der Store-Eintrag auf Englisch angelegt ist):
 | Inhalt der Spielstand-Datei | `game/progression/profile.gd`, `settings.gd`; `docs/game/architecture.md`, „Save data" |
 | „Fortschritt löschen" behält die Einstellungen | `game/content/strings/*.json` — `SETTINGS_RESET_TEXT` |
 | Keine Analyse- oder Werbe-SDKs | kein Ordner `game/addons/` (keine Godot-Plugins); `game/android/build/build.gradle` — `dependencies`, nur die AndroidX-Bibliotheken der Godot-Vorlage |
+
+For Dictomat (`D:\dev\dictomat-mobile`; the app is in German and English, so both versions exist. The Play Console gets
+`datenschutz.html`, because German is the default language of the listing. Each app language links to its own page):
+
+| Statement on the page | Depends on |
+|---|---|
+| What goes to which service | `core/.../Prompts.kt`, `Journal.kt`; `app/.../net/OpenAiClient.kt` |
+| HTTPS only, no redirects | `OpenAiClient.kt`: `urlProblem`, `followRedirects(false)` |
+| The content of snippets stays on the device | `core/.../Pipeline.kt`: `protectSnippets` |
+| What accessibility reads, and no password, PIN or phone fields | `service/DictomatService.kt`: `context`, `updateForeground`; `service/Fields.kt` |
+| History kept for 14 days by default | `data/Settings.kt`: `historyDays`; `data/History.kt` |
+| API keys encrypted with the Android Keystore | `data/KeyStore.kt` |
+| No backup, no device transfer | `AndroidManifest.xml`: `allowBackup="false"`; `res/xml/no_backup.xml` |
+| No analytics or advertising SDKs | `app/build.gradle.kts`: `dependencies` |
