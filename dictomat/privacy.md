@@ -67,8 +67,11 @@ agreed. Through this interface it
 - detects whether a text field is active, what kind it is, which app it belongs to and where the
   keyboard is,
 - detects which app is in the foreground, if you have blocked apps,
-- reads, during a dictation, the character before and the character after the cursor and any
-  selected text, so that spaces are right,
+- reads, during a dictation, up to 20 characters before and after the cursor and any selected
+  text, so that spaces, capitals and punctuation are right. The characters next to the cursor stay
+  on the device; your cleanup service only learns whether the text continues a sentence,
+- reads selected text when you tap "Remember word", so that you can correct the word and add it to
+  your vocabulary,
 - inserts the finished text and, if you say so and the style allows it, sends the message.
 
 Selected text is transmitted only when you have it changed by a voice command. Dictomat stays off

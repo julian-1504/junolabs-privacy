@@ -70,8 +70,12 @@ du zugestimmt hast. Über diese Schnittstelle
 - erkennt sie, ob ein Textfeld aktiv ist, welcher Art es ist, zu welcher App es gehört und wo
   die Tastatur liegt,
 - erkennt sie, welche App im Vordergrund ist, wenn du Apps gesperrt hast,
-- liest sie bei einem Diktat das Zeichen vor und das Zeichen nach der Schreibmarke sowie
-  markierten Text, damit Leerzeichen stimmen,
+- liest sie bei einem Diktat bis zu 20 Zeichen vor und nach der Schreibmarke sowie markierten
+  Text, damit Leerzeichen, Großschreibung und Satzzeichen stimmen. Die Zeichen neben der
+  Schreibmarke bleiben auf dem Gerät; dein Dienst für die Bereinigung erfährt nur, ob der Text
+  einen begonnenen Satz fortsetzt,
+- liest sie markierten Text, wenn du auf „Wort merken“ tippst, damit du das Wort berichtigen und
+  in den Wortschatz aufnehmen kannst,
 - fügt sie den fertigen Text ein und löst, wenn du es ansagst und der Stil es erlaubt, das
   Absenden aus.
 
